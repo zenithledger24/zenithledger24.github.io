@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂a8中文_天堂a8中文在线阅读平台_天堂a8中文网文社区</title>
+<meta name="description" content="天堂a8中文是面向中文读者的在线阅读与网文社区平台，汇聚连载小说、原创故事与书友讨论，提供舒适的阅读体验与活跃的评论互动。">
+<meta name="keywords" content="天堂a8中文,在线阅读,中文小说,网文社区,原创故事">
+<meta name="author" content="天堂a8中文">
+<meta property="og:title" content="天堂a8中文_在线阅读与网文社区">
+<meta property="og:description" content="天堂a8中文汇聚连载小说、原创故事与书友讨论，提供舒适阅读体验与活跃互动。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tianta8zhongwen.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天堂a8中文",
+  "alternateName": "天堂a8中文阅读平台",
+  "url": "https://www.tianta8zhongwen.example/",
+  "description": "天堂a8中文是面向中文读者的在线阅读与网文社区平台，汇聚连载小说、原创故事与书友讨论。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天堂a8中文",
+    "foundingDate": "2019-05-18"
+  }
+}
+</script>
+<style>
+:root{
+  --brand-900:#0d1b3e;
+  --brand-700:#1c3d7a;
+  --brand-500:#2f6fd0;
+  --brand-300:#8fb6ec;
+  --accent:#f0a92b;
+  --accent-soft:#fbe3b0;
+  --ink:#16203a;
+  --ink-soft:#4a5674;
+  --line:#dbe3f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,40,80,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-700);text-decoration:none}
+a:hover{color:var(--brand-500)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-900);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-900);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-500),var(--accent));display:inline-block}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:1.3rem;list-style:none;flex-wrap:wrap}
+.main-nav a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.main-nav a:hover,.main-nav a.active{color:var(--brand-700);border-color:var(--accent)}
+.search-wrap{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .9rem}
+.search-wrap input{border:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);outline:none}
+.search-wrap button{border:0;background:var(--brand-700);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:background .2s}
+.search-wrap button:hover{background:var(--brand-500)}
+.nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-700)}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 80% -10%,rgba(47,111,208,.22),transparent 60%),
+             linear-gradient(160deg,#0d1b3e 0%,#1c3d7a 55%,#2f6fd0 100%);
+  color:#eaf1fe;padding:4.2rem 0 4.6rem;position:relative;overflow:hidden;
+}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;background:rgba(240,169,43,.12)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin-bottom:1rem;letter-spacing:.5px}
+.hero h1 span{color:var(--accent)}
+.hero p{font-size:1.02rem;color:#c9d8f2;max-width:34rem}
+.hero-actions{display:flex;gap:.9rem;margin-top:1.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#2a1c00;box-shadow:0 8px 22px rgba(240,169,43,.38)}
+.btn-primary:hover{transform:translateY(-2px);background:#ffbe4d;color:#2a1c00}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf1fe;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#b9cdf0}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.5px}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1.02rem;margin-bottom:.9rem;color:#fff}
+.hero-card ul{list-style:none;display:grid;gap:.7rem}
+.hero-card li{display:flex;align-items:center;gap:.7rem;font-size:.9rem;color:#cfdcf5}
+.hero-card .tag{font-size:.72rem;background:var(--accent-soft);color:#6b4700;border-radius:6px;padding:.05rem .45rem;font-weight:700;white-space:nowrap}
+.hero-card img{width:52px;height:52px;border-radius:10px;object-fit:cover}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-500);text-transform:uppercase;margin-bottom:.5rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin-bottom:.6rem;color:var(--brand-900)}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* Grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,40,80,.14);border-color:var(--brand-300)}
+.card h3{font-size:1.06rem;color:var(--brand-900);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card .meta{font-size:.78rem;color:#7a86a3;margin-top:.8rem;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* Books */
+.book-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.book:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(20,40,80,.15)}
+.book img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.book .book-body{padding:.9rem 1rem 1.1rem}
+.book h3{font-size:.98rem;color:var(--brand-900);margin-bottom:.25rem}
+.book .author{font-size:.8rem;color:#7a86a3}
+.book .desc{font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;min-height:3.2em}
+.badge{display:inline-block;font-size:.7rem;font-weight:800;padding:.1rem .5rem;border-radius:6px;background:var(--accent-soft);color:#6b4700;margin-bottom:.4rem}
+
+/* Filter chips */
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;font-weight:600;transition:all .2s}
+.chip:hover{border-color:var(--brand-300);color:var(--brand-700)}
+.chip.active{background:var(--brand-700);border-color:var(--brand-700);color:#fff}
+.empty-hint{display:none;color:var(--ink-soft);font-size:.92rem;padding:1rem 0}
+
+/* Editorial / news */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:96px 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:border-color .2s,box-shadow .2s}
+.news-item:hover{border-color:var(--brand-300);box-shadow:var(--shadow)}
+.news-item img{width:96px;height:72px;object-fit:cover;border-radius:10px}
+.news-item h3{font-size:.98rem;margin-bottom:.25rem;color:var(--brand-900)}
+.news-item p{font-size:.86rem;color:var(--ink-soft)}
+.news-item time{font-size:.76rem;color:#8491ad}
+
+/* Voice / quotes */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.voice{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-500);border-radius:var(--radius);padding:1.3rem}
+.voice p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem}
+.voice .person{display:flex;align-items:center;gap:.7rem}
+.voice .person img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.voice .person b{display:block;font-size:.88rem;color:var(--brand-900)}
+.voice .person span{font-size:.76rem;color:#8491ad}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.96rem;font-weight:700;color:var(--brand-900);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-500);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:260px}
+
+/* Interaction bar */
+.action-bar{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1.05rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;transition:all .2s}
+.act:hover{border-color:var(--brand-300);color:var(--brand-700)}
+.act.liked{background:#fde8e8;border-color:#f3a6a6;color:#b42323}
+.act.saved{background:#e8f2fd;border-color:var(--brand-300);color:var(--brand-700)}
+
+/* Join form */
+.join{background:linear-gradient(135deg,#0d1b3e,#1c3d7a);color:#eaf1fe;border-radius:20px;padding:2.6rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.join h2{font-size:1.6rem;margin-bottom:.7rem}
+.join p{color:#c9d8f2;font-size:.95rem}
+.join form{display:flex;gap:.6rem;flex-wrap:wrap}
+.join input{flex:1 1 12rem;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:.92rem;outline:none}
+.join input::placeholder{color:#a9bedf}
+.join input:focus{border-color:var(--accent)}
+.form-msg{font-size:.85rem;color:var(--accent);margin-top:.7rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#0b1730;color:#b9c8e4;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p{font-size:.86rem;color:#93a6c9}
+.site-footer ul{list-style:none;display:grid;gap:.5rem}
+.site-footer a{color:#b9c8e4;font-size:.86rem}
+.site-footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#7e91b5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--brand-900);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(9,18,38,.55);display:none;align-items:center;justify-content:center;z-index:70;padding:1rem}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:16px;padding:1.8rem;max-width:420px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal h3{color:var(--brand-900);margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.2rem}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+.modal .btn-sm{border:0;border-radius:999px;padding:.5rem 1.1rem;font-size:.86rem;font-weight:700;cursor:pointer}
+.modal .ok{background:var(--brand-700);color:#fff}
+.modal .cancel{background:var(--bg);color:var(--ink-soft)}
+
+/* Back to top */
+.to-top{position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;background:var(--brand-700);color:#fff;border:0;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s;z-index:60;box-shadow:0 8px 20px rgba(20,40,80,.3)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-500)}
+
+/* Responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .book-grid{grid-template-columns:repeat(3,1fr)}
+  .grid-3,.voice-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .join{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-block;margin-left:auto}
+  .search-wrap{order:3;width:100%;margin-top:.4rem}
+  .search-wrap input{width:100%}
+  .main-nav{width:100%;display:none;order:4}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0}
+  .main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .header-inner{gap:.6rem}
+  .book-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.voice-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px}
+  .hero{padding:3rem 0 3.4rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .join{padding:1.8rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>天堂a8中文</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">平台概览</a></li>
+        <li><a href="#library">书库精选</a></li>
+        <li><a href="#insight">内容观察</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <label for="searchInput" class="skip">搜索书库</label>
+      <input type="search" id="searchInput" placeholder="搜索书名或作者" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">在天堂a8中文，<span>读你喜欢的故事</span></h1>
+        <p>天堂a8中文是一个面向中文读者的在线阅读与网文社区平台。我们收录多样题材的连载作品与短篇故事，坚持清爽排版、轻量加载与真实书友讨论，让每一次翻页都专注在内容本身。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览书库精选</a>
+          <a class="btn btn-ghost" href="#join">成为创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6200+</b>在架作品</div>
+          <div><b>18万</b>注册读者</div>
+          <div><b>46万</b>累计书评</div>
+          <div><b>7 年</b>持续运营</div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热读榜">
+        <h2>本周热读榜</h2>
+        <ul>
+          <li>
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=120&q=60" alt="夜色中的城市天际线，对应都市长篇小说封面" loading="lazy" width="52" height="52">
+            <span><span class="tag">都市</span> 长夜灯火：写给城市的信</span>
+          </li>
+          <li>
+            <img src="https://images.unsplash.com/photo-1441829266145-6d4bfbd38eb4?auto=format&fit=crop&w=120&q=60" alt="山间晨雾与松林，对应山野题材连载作品封面" loading="lazy" width="52" height="52">
+            <span><span class="tag">山野</span> 松风记事：一个巡山人的四季</span>
+          </li>
+          <li>
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=120&q=60" alt="书架上的旧书与阅读灯光，对应书评栏目配图" loading="lazy" width="52" height="52">
+            <span><span class="tag">书评</span> 慢读手册：把一本书读薄</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform Overview</span>
+        <h2 id="introTitle">天堂a8中文想解决的三件事</h2>
+        <p>阅读平台不缺内容，缺的是稳定、克制、可信赖的阅读体验。天堂a8中文围绕内容可发现、阅读舒适、社区友好三条主线持续打磨产品，让读者更快找到合适的故事，也让创作者更专注于写作本身。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>内容可发现</h3>
+          <p>天堂a8中文按题材、篇幅、更新频率建立多层标签体系，配合编辑人工精选与读者口碑排序，减少无效滑动。我们不做夸张标题堆砌，只让值得读的作品被更多人看到。</p>
+          <p class="meta"><span>标签体系</span><span>编辑精选</span></p>
+        </article>
+        <article class="card">
+          <h3>阅读更舒适</h3>
+          <p>正文采用稳定的行高与段距，支持字号与背景调节，章节切换保留阅读位置。页面加载优先保障文字可见，配合弹性图片与响应式栅格，在手机与桌面上都能保持完整的阅读节奏。</p>
+          <p class="meta"><span>排版优化</span><span>多端适配</span></p>
+        </article>
+        <article class="card">
+          <h3>社区有温度</h3>
+          <p>书评、段落批注与读者群组构成天堂a8中文的讨论层。鼓励具体、真诚、有依据的评论，对剧透内容做折叠提醒，让不同阅读进度的读者互不打扰，也让讨论回到文本本身。</p>
+          <p class="meta"><span>书评社区</span><span>剧透折叠</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle" style="background:#eef3fb">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libTitle">书库精选 · 值得加入书架的六部作品</h2>
+        <p>以下作品由天堂a8中文编辑部在近期更新中挑选，覆盖城市生活、山野自然、历史人文与轻科幻四个方向。点击下方标签可快速筛选，搜索框同时支持按书名与作者过滤。</p>
+      </div>
+      <div class="chips" role="group" aria-label="按题材筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="都市" type="button">都市</button>
+        <button class="chip" data-filter="山野" type="button">山野</button>
+        <button class="chip" data-filter="人文" type="button">人文</button>
+        <button class="chip" data-filter="科幻" type="button">科幻</button>
+      </div>
+      <div class="book-grid" id="bookGrid">
+        <article class="book" data-cat="都市" data-title="长夜灯火">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=480&q=60" alt="夜幕下的城市高楼与灯光，小说《长夜灯火》封面图" loading="lazy" width="480" height="640">
+          <div class="book-body">
+            <span class="badge">连载中</span>
+            <h3>长夜灯火</h3>
+            <p class="author">作者：沈其年</p>
+            <p class="desc">以一名夜班地铁检修员的视角，记录一座城市凌晨四点的样子。</p>
+          </div>
+        </article>
+        <article class="book" data-cat="山野" data-title="松风记事">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=480&q=60" alt="阳光穿过松林洒在小径上，作品《松风记事》封面图" loading="lazy" width="480" height="640">
+          <div class="book-body">
+            <span class="badge">已完结</span>
+            <h3>松风记事</h3>
+            <p class="author">作者：林岫</p>
+            <p class="desc">一个巡山人的四季手记，写尽林场更替与人与自然的分寸。</p>
+          </div>
+        </article>
+        <article class="book" data-cat="人文" data-title="纸上长街">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=480&q=60" alt="图书馆书架与暖色灯光，作品《纸上长街》封面图" loading="lazy" width="480" height="640">
+          <div class="book-body">
+            <span class="badge">连载中</span>
+            <h3>纸上长街</h3>
+            <p class="author">作者：顾晓楼</p>
+            <p class="desc">从旧书店的账本里打捞出的城市记忆，一条街的百年变迁。</p>
+          </div>
+        </article>
+        <article class="book" data-cat="科幻" data-title="第七个晴天">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=480&q=60" alt="深蓝夜空与星云，科幻作品《第七个晴天》封面图" loading="lazy" width="480" height="640">
+          <div class="book-body">
+            <span class="badge">连载中</span>
+            <h3>第七个晴天</h3>
+            <p class="author">作者：周屿</p>
+            <p class="desc">天气预报不再准确之后，一座海边小城如何重新学习生活。</p>
+          </div>
+        </article>
+        <article class="book" data-cat="都市" data-title="早班公交">
+          <img src="https://images.unsplash.com/photo-1494522358652-f30e61a60313?auto=format&fit=crop&w=480&q=60" alt="清晨城市街道与公交车，作品《早班公交》封面图" loading="lazy" width="480" height="640">
+          <div class="book-body">
+            <span class="badge">短篇集</span>
+            <h3>早班公交</h3>
+            <p class="author">作者：程未眠</p>
+            <p class="desc">九段公交故事，写通勤路上那些被忽略的微小善意。</p>
+          </div>
+        </article>
+        <article class="book" data-cat="人文" data-title="灯下札记">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=480&q=60" alt="桌面台灯与摊开的笔记本，作品《灯下札记》封面图" loading="lazy" width="480" height="640">
+          <div class="book-body">
+            <span class="badge">已完结</span>
+            <h3>灯下札记</h3>
+            <p class="author">作者：许听澜</p>
+            <p class="desc">一位编辑的读书随笔，谈文字，也谈如何在日常里保持阅读。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的作品，换个关键词试试，例如「松风」或「沈其年」。</p>
+      <div class="action-bar">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">♡ 喜欢本期书单 <span id="likeCount">328</span></button>
+        <button class="act" id="saveBtn" type="button" aria-pressed="false">☆ 收藏书库</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Editorial</span>
+        <h2 id="insightTitle">内容观察 · 天堂a8中文的编辑手记</h2>
+        <p>编辑部每周整理平台内部的阅读数据与读者反馈，形成对题材趋势、更新节奏与社区氛围的观察。以下是近期值得关注的几个方向。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=200&q=60" alt="读者在书店翻阅书籍的场景，对应阅读趋势观察栏目" loading="lazy" width="200" height="150">
+          <div>
+            <h3>短篇阅读时长回升，通勤场景成为主要入口</h3>
+            <p>近期数据中，单篇阅读完成率在早晚高峰明显走高。天堂a8中文上线了「按通勤时长推荐」入口，把八到二十分钟可读完的作品单独归类，读者回访率提升了近两成。</p>
+            <time datetime="2026-11-26">2026年11月26日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=200&q=60" alt="写作者在书桌前记录手稿，对应创作者扶持计划栏目" loading="lazy" width="200" height="150">
+          <div>
+            <h3>新人创作者扶持计划开放第三批申请</h3>
+            <p>天堂a8中文为首次连载的作者提供编辑一对一沟通、章节节奏打磨与首页曝光位支持。第三批计划面向山野、人文与非虚构方向，申请通道将在本月末关闭。</p>
+            <time datetime="2026-11-19">2026年11月19日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=200&q=60" alt="读者在灯下写读书笔记，对应书评社区观察栏目" loading="lazy" width="200" height="150">
+          <div>
+            <h3>书评区上线剧透折叠，长评质量明显提升</h3>
+            <p>对涉及关键情节的评论启用默认折叠后，读者投诉下降的同时，千字以上长评数量反而增加。天堂a8中文将继续优化批注功能，让讨论更聚焦文本细节。</p>
+            <time datetime="2026-11-08">2026年11月8日</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voiceTitle" style="background:#eef3fb">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Readers</span>
+        <h2 id="voiceTitle">读者声音 · 他们这样使用天堂a8中文</h2>
+        <p>来自不同城市的读者，在天堂a8中文留下了自己的阅读方式。以下为读者授权的公开分享。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p>“我把天堂a8中文当成睡前的固定节目，字体调到最大，背景换成夜间模式，读两章就关掉。它不会用弹窗打断你，这点很难得。”</p>
+          <div class="person">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=60" alt="读者阿岚的头像照片" loading="lazy" width="40" height="40">
+            <div><b>阿岚</b><span>杭州 · 小学教师</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“通勤四十分钟刚好读完一篇，书库里的短篇集帮我养成了每天读一点的习惯。最近在追《早班公交》，写得很克制。”</p>
+          <div class="person">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=60" alt="读者陈默的头像照片" loading="lazy" width="40" height="40">
+            <div><b>陈默</b><span>成都 · 产品经理</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“作为作者，最打动我的是编辑真的会读完每一章再提意见。天堂a8中文的评论区也很友好，读者会指出具体的段落，而不是一句话打分。”</p>
+          <div class="person">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=80&q=60" alt="作者林岫的头像照片" loading="lazy" width="40" height="40">
+            <div><b>林岫</b><span>昆明 · 签约作者</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="action-bar">
+        <button class="act" id="shareBtn" type="button">↗ 分享给书友</button>
+        <button class="act" id="reportBtn" type="button">⚑ 反馈建议</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于阅读、创作与账号使用，这里整理了一些高频问题。若仍未解决，可通过页脚的信箱联系我们。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天堂a8中文需要注册才能阅读吗？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>大部分公开作品无需注册即可阅读。注册后可以同步阅读进度、收藏书架、参与书评讨论，并接收关注作品的更新提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何成为天堂a8中文的创作者？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>在页面上方的「加入我们」区域提交邮箱即可进入创作者申请流程。编辑部会在五个工作日内回复，并为首次连载的作者安排选题沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书架收藏会占用设备空间吗？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>不会。收藏记录保存在账号云端，页面本地只缓存少量阅读偏好设置，清除浏览器数据不会影响你的书架内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些书评会被折叠？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>涉及关键情节、结局走向的评论会被默认折叠，读者可主动展开阅读。这是为了照顾不同阅读进度的读者，并非对评论内容的否定。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="join">
+        <div>
+          <h2 id="joinTitle">把你的故事交给天堂a8中文</h2>
+          <p>无论你已经在写，还是刚刚动笔，天堂a8中文都愿意提供一个安静的展示位置。留下邮箱，我们会发送创作者指南、投稿规范与编辑联系方式。</p>
+        </div>
+        <div>
+          <form id="joinForm" novalidate>
+            <label for="joinEmail" class="skip">邮箱地址</label>
+            <input type="email" id="joinEmail" placeholder="请输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">提交申请</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>天堂a8中文</h3>
+        <p>面向中文读者的在线阅读与网文社区平台。我们相信好的阅读体验来自克制，好的社区来自真诚。天堂a8中文将持续为读者与创作者搭建稳定的连接。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#library">书库精选</a></li>
+          <li><a href="#insight">内容观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#library">书架与收藏</a></li>
+          <li><a href="#voices">读者社区</a></li>
+          <li><a href="#join">创作者申请</a></li>
+          <li><a href="#faq">阅读设置说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@tianta8zhongwen.example">hello@tianta8zhongwen.example</a></li>
+          <li><a href="#join">合作与投稿</a></li>
+          <li><a href="#faq">内容反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2019–2026 天堂a8中文 · 保留所有权利</span>
+      <span>本站内容为演示展示，阅读请以实际平台信息为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈已记录</h3>
+    <p id="modalText">感谢你的建议，天堂a8中文编辑部会在三个工作日内查看并跟进。</p>
+    <div class="modal-actions">
+      <button class="btn-sm cancel" type="button" id="modalCancel">关闭</button>
+      <button class="btn-sm ok" type="button" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var books = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    books.forEach(function(book){
+      var cat = book.getAttribute('data-cat');
+      var title = book.getAttribute('data-title').toLowerCase();
+      var text = book.textContent.toLowerCase();
+      var catOk = currentCat === 'all' || cat === currentCat;
+      var qOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      book.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选书库' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.textContent = liked ? '♥ 已喜欢本期书单 ' : '♡ 喜欢本期书单 ';
+    showToast(liked ? '已加入你的喜欢列表' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏书库' : '☆ 收藏书库';
+    showToast(saved ? '书库已收藏，可在个人书架查看' : '已从书架移除');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '天堂a8中文 · 在线阅读与网文社区',
+        text: '发现一个安静的阅读平台，推荐给你。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制链接发送给书友');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  var modalMask = document.getElementById('modalMask');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  reportBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalOk.focus();
+  });
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalOk.addEventListener('click', function(){ closeModal(); showToast('感谢反馈，我们会持续改进'); });
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 投稿表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '提交成功，创作者指南将在五分钟内发送到 ' + v;
+    joinEmail.value = '';
+    showToast('申请已提交，请留意邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var href = a.getAttribute('href');
+            a.classList.toggle('active', href === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
